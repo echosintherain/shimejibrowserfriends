@@ -7,13 +7,7 @@
 ```
 
 # Shimeji Browser Extension
-
-![Shimeji Browser Extension settings view](images/app-settings-view.png)
-![Shimeji Browser Extension popup view](images/app-popup-view.png)
-![Shimeji Browser Extension screenshot 3](images/1774926835_grim.png)
-![Shimeji Browser Extension screenshot 4](images/1774926846_grim.png)
-![Shimeji Browser Extension screenshot 5](images/1774926864_grim.png)
-
+Awaiting  verification on the firefox extension store
 Tiny browser friends, but for the web.
 
 Shimeji Browser Extension lets little mascots scamper across the pages you visit, curl up for a nap, bother you for reminders, and generally act like they have moved into your tabs without paying rent.
